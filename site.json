@@ -469,6 +469,36 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0265/9784636970265.jpg",
    "me": 1213310,
    "item": "20148884"
+  },
+  "Loop Experience 2": {
+   "url": "https://item.rakuten.co.jp/loopjapan/en-ex-2_cp/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/loopjapan/cabinet/12976344/13099317/13099337/imgrc0111241193.jpg",
+   "me": 1426048,
+   "item": "10000021"
+  },
+  "オーディオテクニカ AT-LP60XBT": {
+   "url": "https://item.rakuten.co.jp/audio-technica/160700010/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/audio-technica/cabinet/event_thum/160700010.jpg",
+   "me": 1410120,
+   "item": "10000220"
+  },
+  "オーディオテクニカ ATH-AVC200": {
+   "url": "https://item.rakuten.co.jp/yamada-denki/2367672012/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000228/2367672012.jpg",
+   "me": 1357621,
+   "item": "10152809"
+  },
+  "オーディオテクニカ ATH-M20x": {
+   "url": "https://item.rakuten.co.jp/audio-technica/380320510/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/audio-technica/cabinet/event_thum/380320510.jpg",
+   "me": 1410120,
+   "item": "10000525"
+  },
+  "ソニー SRS-XB100": {
+   "url": "https://item.rakuten.co.jp/yamada-denki/1592352010/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000310/1592352010.jpg",
+   "me": 1357621,
+   "item": "10587367"
   }
  }
 }
