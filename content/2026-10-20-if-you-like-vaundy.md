@@ -1,6 +1,6 @@
 ---
-title: Vaundyが好きな人におすすめのアーティスト4選｜ジャンルを越える作り手の次の一組
-description: 「怪獣の花唄」「踊り子」のVaundyが好きなあなたに、King Gnu、Kroi、OddRe:、Tani Yuukiの4組を紹介します。ジャンル横断のサウンド、作り手の顔が見える作家性、ネット発のブレイクという共通点と違いから、あなたの次の推しが見つかります。
+title: Vaundyに似てるアーティスト4選｜好きな人におすすめのKing Gnu・Kroi・OddRe:・Tani Yuuki
+description: Vaundyに似てるアーティストを探しているあなたに、King Gnu、Kroi、OddRe:、Tani Yuukiの4組を紹介します。ジャンル横断のサウンド、作り手の顔が見える作家性、ネット発のブレイクという共通点と違いから、あなたの次の推しが見つかります。
 category: シンガー
 ---
 「怪獣の花唄」や「踊り子」を聴いて、Vaundyのような音楽をもっと知りたいと感じたことはありませんか。

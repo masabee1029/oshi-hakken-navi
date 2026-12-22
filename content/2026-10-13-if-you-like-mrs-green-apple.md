@@ -1,6 +1,6 @@
 ---
-title: Mrs. GREEN APPLEが好きな人におすすめのバンド3選｜前向きなポップロック
-description: Mrs. GREEN APPLEが好きな人に向けて、Official髭男dism、緑黄色社会、DISH//を紹介します。明るいサウンドや前向きな歌詞、伸びやかな高音など、ミセスと通じる魅力から次の推しを探せます。
+title: ミセス（Mrs. GREEN APPLE）に似てるバンド3選｜好きな人におすすめの髭男・緑黄色社会・DISH//
+description: Mrs. GREEN APPLE（ミセス）に似てるアーティストを探している人に、Official髭男dism、緑黄色社会、DISH//を紹介します。明るいサウンドや前向きな歌詞、伸びやかな高音など、ミセスと通じる魅力から次の推しを探せます。
 category: バンド
 ---
 「ケセラセラ」「ライラック」で日本レコード大賞を2年連続で受賞し、2020年代のチャートの常連となったMrs. GREEN APPLE。
