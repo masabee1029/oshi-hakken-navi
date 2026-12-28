@@ -1,6 +1,6 @@
 ---
-title: SEKAI NO OWARIが好きな人におすすめのアーティスト5選｜おとぎ話のような世界観とドラマチックな展開で選ぶ次の音楽
-description: SEKAI NO OWARI（セカオワ）が好きな人に向けて、YOASOBI、チャラン・ポ・ランタン、CLAN QUEEN、DAOKO、Imagine Dragonsの5組を紹介します。結論は「物語の歌ならYOASOBI、舞台のような演出ならチャラン・ポ・ランタン、世界観を丸ごと作る姿勢ならCLAN QUEEN、ピアノやエレクトロの広がりならDAOKO、スタジアムの高揚感ならImagine Dragons」。共通点と違いから、次の推しが見つかります。
+title: セカオワ（SEKAI NO OWARI）に似てるアーティスト5選｜好きな人におすすめのYOASOBI・CLAN QUEEN・DAOKOほか
+description: SEKAI NO OWARI（セカオワ）に似てるアーティストを探している人に、YOASOBI、チャラン・ポ・ランタン、CLAN QUEEN、DAOKO、Imagine Dragonsの5組を紹介します。結論は「物語の歌ならYOASOBI、舞台のような演出ならチャラン・ポ・ランタン、世界観を丸ごと作る姿勢ならCLAN QUEEN、ピアノやエレクトロの広がりならDAOKO、スタジアムの高揚感ならImagine Dragons」。共通点と違いから、次の推しが見つかります。
 category: バンド
 ---
 「RPG」や「Dragon Night」を聴いていると、まるで1本の物語の中に入り込んだような気持ちになったことはありませんか。

@@ -1,6 +1,6 @@
 ---
-title: Novelbrightが好きな人におすすめのバンド4選｜高音の歌声と手紙のような語りかけで選ぶ次の音楽
-description: Novelbright（ノーベルブライト）が好きな人に向けて、SPYAIR、BUMP OF CHICKEN、DISH//、Do As Infinityの4組を紹介します。結論は「高音で突き抜けるロックならSPYAIR、手紙のような語りかけならBUMP OF CHICKEN、やわらかい歌声ならDISH//、路上から広がった歩みならDo As Infinity」。共通点と違いから、次の推しが見つかります。
+title: Novelbrightに似てるバンド4選｜好きな人におすすめのSPYAIR・BUMP OF CHICKEN・DISH//・Do As Infinity
+description: Novelbright（ノーベルブライト）に似てるアーティストを探している人に、SPYAIR、BUMP OF CHICKEN、DISH//、Do As Infinityの4組を紹介します。結論は「高音で突き抜けるロックならSPYAIR、手紙のような語りかけならBUMP OF CHICKEN、やわらかい歌声ならDISH//、路上から広がった歩みならDo As Infinity」。共通点と違いから、次の推しが見つかります。
 category: バンド
 ---
 サビで声がぐっと高く突き抜ける瞬間に、思わず胸が熱くなったことはありませんか。

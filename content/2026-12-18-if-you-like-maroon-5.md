@@ -1,6 +1,6 @@
 ---
-title: Maroon 5が好きな人におすすめの洋楽ポップ4選｜Britney Spears・Flo Rida・Pitbull・Will Smithで選ぶ次の1組
-description: Maroon 5が好きな人に向けて、Britney Spears、Flo Rida、Pitbull、Will Smithの4組を紹介します。結論は「耳に残るメロディならBritney Spears、クラブで踊れる曲ならFlo Rida、ノリの良い共演ならPitbull、親しみやすい明るさならWill Smith」です。
+title: Maroon 5に似てるアーティスト4選｜好きな人におすすめのBritney Spears・Flo Rida・Pitbull・Will Smith
+description: Maroon 5（マルーン5）に似てるアーティストを探している人に、Britney Spears、Flo Rida、Pitbull、Will Smithの4組を紹介します。結論は「耳に残るメロディならBritney Spears、クラブで踊れる曲ならFlo Rida、ノリの良い共演ならPitbull、親しみやすい明るさならWill Smith」です。
 category: シンガー
 ---
 Maroon 5の「Sugar」や「Moves Like Jagger」を聴くと、明るくて、つい口ずさみたくなりませんか。

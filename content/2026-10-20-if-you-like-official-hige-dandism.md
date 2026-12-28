@@ -1,6 +1,6 @@
 ---
-title: Official髭男dismが好きな人におすすめのアーティスト4選｜ピアノと歌心で選ぶ次の一組
-description: 「Pretender」「Subtitle」のOfficial髭男dismが好きなあなたに、sumika、コブクロ、松任谷由実、Mr.Childrenの4組を紹介します。ピアノを軸にしたポップス、等身大の「僕」の言葉、歌心で聴かせる声という共通点と違いから、あなたの次の推しが見つかります。
+title: ヒゲダン（Official髭男dism）に似てるアーティスト4選｜好きな人におすすめのsumika・コブクロ・ユーミン・ミスチル
+description: 「Pretender」「Subtitle」のOfficial髭男dism（ヒゲダン）に似てるアーティストを探しているあなたに、sumika、コブクロ、松任谷由実、Mr.Childrenの4組を紹介します。ピアノを軸にしたポップス、等身大の「僕」の言葉、歌心で聴かせる声という共通点と違いから、あなたの次の推しが見つかります。
 category: バンド
 ---
 「Pretender」や「Subtitle」のサビで、胸がぎゅっとなった経験はありませんか。

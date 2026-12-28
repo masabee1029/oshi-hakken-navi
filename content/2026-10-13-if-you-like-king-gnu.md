@@ -1,6 +1,6 @@
 ---
-title: King Gnuが好きな人におすすめのアーティスト4選｜ジャンル横断の音楽を深掘り
-description: King Gnuが好きな人に向けて、Chevon、藤井風、GLIM SPANKY、muqueを紹介します。ジャンルを横断するサウンドや本格派の演奏、印象的な歌声など、King Gnuと通じる魅力から次に聴きたい音楽を探せます。
+title: King Gnuに似てるアーティスト4選｜好きな人におすすめのChevon・藤井風・GLIM SPANKY・muque
+description: King Gnuに似てるアーティストを探している人に、Chevon、藤井風、GLIM SPANKY、muqueを紹介します。ジャンルを横断するサウンドや本格派の演奏、印象的な歌声など、King Gnuと通じる魅力から次に聴きたい音楽を探せます。
 category: バンド
 ---
 「白日」で国民的な存在となり、『呪術廻戦』の「一途」「逆夢」「SPECIALZ」でアニメファンにも広く浸透したKing Gnu。

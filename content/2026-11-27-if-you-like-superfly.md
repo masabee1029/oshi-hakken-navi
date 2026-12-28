@@ -1,6 +1,6 @@
 ---
-title: Superflyが好きな人におすすめのシンガー4選｜全力の歌声・ロックの土台・光の言葉で選ぶ次の1人
-description: Superflyが好きな人に向けて、Lenny Kravitz、Gwen Stefani、Lady Gaga、ACAねの4人を紹介します。結論は「ロックの土台ならLenny Kravitz、女性ロックボーカルならGwen Stefani、声の迫力ならLady Gaga、日本の歌唱力型ならACAね」です。
+title: Superflyに似てるアーティスト4選｜好きな人におすすめのACAね・Lady Gaga・Gwen Stefani・Lenny Kravitz
+description: Superflyに似てるアーティストを探している人に、Lenny Kravitz、Gwen Stefani、Lady Gaga、ACAねの4人を紹介します。結論は「ロックの土台ならLenny Kravitz、女性ロックボーカルならGwen Stefani、声の迫力ならLady Gaga、日本の歌唱力型ならACAね」です。
 category: シンガー
 ---
 「愛をこめて花束を」のサビで、胸がぐっと熱くなったことはありませんか。
