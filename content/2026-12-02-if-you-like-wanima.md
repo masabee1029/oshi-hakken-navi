@@ -1,6 +1,6 @@
 ---
-title: WANIMAが好きな人におすすめのバンド4選｜みんなで歌う掛け声・3人の疾走感・正直な言葉・幼なじみの絆で選ぶ次の1組
-description: WANIMAが好きな人に向けて、GREEN DAY、THE OFFSPRING、Foo Fighters、SEKAI NO OWARIの4組を紹介します。結論は「3人の疾走感ならGREEN DAY、みんなで歌う掛け声ならTHE OFFSPRING、正直な言葉ならFoo Fighters、幼なじみの絆ならSEKAI NO OWARI」です。
+title: WANIMAに似てるバンド4選｜好きな人におすすめのGREEN DAY・THE OFFSPRING・Foo Fightersほか
+description: WANIMAに似てるバンドを探している人に、GREEN DAY、THE OFFSPRING、Foo Fighters、SEKAI NO OWARIの4組を紹介します。結論は「3人の疾走感ならGREEN DAY、みんなで歌う掛け声ならTHE OFFSPRING、正直な言葉ならFoo Fighters、幼なじみの絆ならSEKAI NO OWARI」です。
 category: バンド
 ---
 WANIMAのライブで、サビを一緒に叫んで、すっきりした経験はありませんか。

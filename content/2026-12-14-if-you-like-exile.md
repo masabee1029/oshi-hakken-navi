@@ -1,6 +1,6 @@
 ---
-title: EXILEが好きな人におすすめのダンス＆ボーカルグループ4選｜MADKID・BIGBANG・BTS・XGで選ぶ次の1組
-description: EXILEが好きな人に向けて、MADKID、BIGBANG、BTS、XGの4組を紹介します。結論は「日本の歌とラップの分業ならMADKID、自分たちで作る強さならBIGBANG、物語とファンとのつながりならBTS、英語のヒップホップならXG」です。
+title: EXILEに似てるグループ4選｜好きな人におすすめのMADKID・BIGBANG・BTS・XG
+description: EXILEに似てるグループを探している人に、MADKID、BIGBANG、BTS、XGの4組を紹介します。結論は「日本の歌とラップの分業ならMADKID、自分たちで作る強さならBIGBANG、物語とファンとのつながりならBTS、英語のヒップホップならXG」です。
 category: シンガー
 ---
 EXILEの「Ti Amo」や「I Wish For You」を聴くと、歌の力と、踊る人たちの迫力が、一度に伝わってきませんか。

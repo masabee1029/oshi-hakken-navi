@@ -1,6 +1,6 @@
 ---
-title: miletが好きな人におすすめのシンガー4選｜低く深い声・英語混じり・アニメ主題歌で選ぶ次の1人
-description: miletが好きな人に向けて、Aimer、Mina Okabe、somei、Superflyの4人を紹介します。結論は「声の質感ならAimer、英語詞のささやきならMina Okabe、ギター弾き語り出身の自作ならsomei、全力の歌声ならSuperfly」。共通点と違いから、次の1人が見つかります。
+title: miletに似てる歌手4選｜好きな人におすすめのAimer・Mina Okabe・somei・Superfly
+description: miletに似てる歌手を探している人に、Aimer、Mina Okabe、somei、Superflyの4人を紹介します。結論は「声の質感ならAimer、英語詞のささやきならMina Okabe、ギター弾き語り出身の自作ならsomei、全力の歌声ならSuperfly」。共通点と違いから、次の1人が見つかります。
 category: シンガー
 ---
 「Anytime Anywhere」の低く深い声に、思わず聴き入ったことはありませんか。

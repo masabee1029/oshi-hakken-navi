@@ -1,6 +1,6 @@
 ---
-title: SPYAIRが好きな人におすすめのアニメロックバンド5選｜銀魂・ハイキュー!!の熱さで選ぶ次の一組
-description: SPYAIRが好きな人に向けて、UVERworld、MAN WITH A MISSION、10-FEET、OxT、ELLEGARDENの5組を紹介します。結論は「言葉数の多い熱さならUVERworld、英語サビとアニメ主題歌の数ならマンウィズ、仲間と肩を組む泥臭さなら10-FEET、作品を盛り上げる王道アニソンならOxT、メロディックパンクの叫びならエルレ」。共通点と違いから、あなたの次の推しが見つかります。
+title: SPYAIRに似てるバンド5選｜好きな人におすすめのUVERworld・マンウィズ・10-FEET・OxT・エルレ
+description: SPYAIRに似てるバンドを探している人に、UVERworld、MAN WITH A MISSION、10-FEET、OxT、ELLEGARDENの5組を紹介します。結論は「言葉数の多い熱さならUVERworld、英語サビとアニメ主題歌の数ならマンウィズ、仲間と肩を組む泥臭さなら10-FEET、作品を盛り上げる王道アニソンならOxT、メロディックパンクの叫びならエルレ」。共通点と違いから、あなたの次の推しが見つかります。
 category: バンド
 ---
 「サムライハート（Some Like It Hot!!）」や「オレンジ」を聴いて、アニメの名場面と一緒に胸が熱くなったことはありませんか。
