@@ -141,6 +141,22 @@ def picks_box(cat, title, compact=False, slug=None):
         for q, label, note in (lst[:2] if compact else lst))
     return '<div class="picks"><div class="picks-h">%s</div>%s</div>' % (e(title), items)
 
+def artist_box(a):
+    """「〇〇に似てる」記事（if-you-like-*）のまとめの前に、紹介した人の CD を 1 か所に集める（2027-01-01）。
+    似てる人を探しに来た読者に、オーディオ機器より先に、いま選んだ人の作品を案内するため。
+    site.json の artist_box: false で止めると、前の商品枠に戻る。CD の枠が 2 つ未満の記事も前のまま。"""
+    e = html.escape
+    lst = a.get("shops", [])
+    if not SITECFG.get("artist_box", True) or not a["slug"].startswith("if-you-like-") or len(lst) < 2:
+        return ""
+    items = "".join(
+        '<div class="pick"><div><strong>%s</strong></div>'
+        '<a class="btn amz" rel="nofollow sponsored noopener" target="_blank" href="%s">Amazon</a>'
+        '<a class="btn rkt" rel="nofollow sponsored noopener" target="_blank" href="%s">楽天</a></div>'
+        % (e(re.sub(r" CD$", "", q)), e(amazon_link(q)), e(rakuten_link(q))) for q, _ in lst)
+    return ('<div class="picks"><div class="picks-h">気になった一組のCDを探す</div>'
+            '<p style="margin:0 0 8px">まず公式の動画や配信で1曲。もっと聴きたくなったら、CDで曲順ごと楽しめます。</p>%s</div>' % items)
+
 # ---------- ASP の提携広告（site.json の vc_ads＝バリューコマース、a8_ads＝A8.net。2026-10-23 追加） ----------
 VC_ADS = SITECFG.get("vc_ads", []) + SITECFG.get("a8_ads", [])
 
@@ -353,7 +369,8 @@ def load_articles():
         d = fn[:10]
         slug = fn[11:-3]
         body, toc = md(m.group(2))
-        arts.append(dict(meta, date=d, slug=slug, body=body, toc=toc, url="articles/%s.html" % slug))
+        shops = [(q, lb) for q, lb in re.findall(r"\[\[shop:([^|\]]+)\|([^\]]+)\]\]", m.group(2)) if q.endswith(" CD")]
+        arts.append(dict(meta, date=d, slug=slug, body=body, toc=toc, shops=shops, url="articles/%s.html" % slug))
     arts.sort(key=lambda a: a["date"], reverse=True)
     return arts
 
@@ -653,7 +670,7 @@ def build():
             art = toc + art
         k = art.rfind('<h2 id="s%d">' % len(a["toc"])) if a["toc"] else -1
         if k > 0:
-            art = art[:k] + picks_box(cat, SITECFG["picks_title_long"], slug=a["slug"]) + vc_box(cat) + art[k:]
+            art = art[:k] + (artist_box(a) or picks_box(cat, SITECFG["picks_title_long"], slug=a["slug"])) + vc_box(cat) + art[k:]
         else:
             art += picks_box(cat, SITECFG["picks_title_long"], slug=a["slug"]) + vc_box(cat)
         art = sec_images(a, art)
