@@ -46,3 +46,5 @@ ZEBRAHEADが好きな人におすすめのバンド | バンド
 済 フュージョン入門｜T-SQUAREから聴くインストバンドの楽しみ方 | 入門 | t-square-fusion-intro
 # 2026-12-30: T-SQUARE・OddRe・ZEBRAHEAD の行は、未紹介で合うバンドが4組そろわないため保留（used_artists --free）。MVのイラストから広げる入門記事（被り数えなし）を1本
 済 MVの絵から音楽を広げる入門｜寺田てら・美好よしみ・米山舞が手がけた曲 | 入門 | mv-illustrator-music-intro
+# 2027-01-01: T-SQUARE・OddRe・ZEBRAHEAD の行は、未紹介で合うバンドが4組そろわないため保留（used_artists --free）。ZEBRAHEAD を主役にした入門記事（被り数えなし）を1本
+済 ZEBRAHEAD入門｜最初の1曲と、ラップ×パンクの聴き方 | 入門 | zebrahead-punk-intro
